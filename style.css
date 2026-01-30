@@ -1,0 +1,29 @@
+/* style.css */
+body {
+    text-align: center; /* 全体を真ん中寄せに */
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #F6F7F8; /* 月白 */
+}
+
+.post {
+    background-color: #FEFEFE;
+    margin: 20px auto;
+    padding: 15px;
+    width: 80%;
+    max-width: 500px; /* 写真の最大幅 */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.photo {
+    width: 100%; /* 枠いっぱいに広げる */
+    height: auto;
+}
+
+.date {
+    font-weight: bold;
+    color: #000B00;
+}
